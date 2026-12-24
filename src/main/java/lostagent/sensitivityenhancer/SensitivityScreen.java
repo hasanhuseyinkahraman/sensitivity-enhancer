@@ -53,7 +53,7 @@ public class SensitivityScreen extends Screen {
                 SensitivitySettings.cpi = cpi;
 
 
-
+                SensitivitySettings.save();
                 IO.println("Settings saved.");
                 this.onClose(); 
             }

@@ -22,6 +22,7 @@ public class SensitivityEnhancer implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Lost Agent's Minecraft Mod journey begins!");
+		SensitivitySettings.load();
 	}
 
 	public static Identifier id(String path) {
