@@ -60,7 +60,7 @@ public class SensitivityScreen extends Screen {
 
             catch (NumberFormatException e) {
                 IO.println("Error saving settings.");
-                this.message.setMessage(Component.literal("Error while saving settings. Check values given"));
+                this.message.setMessage(Component.literal("Error while saving settings. Mayhaps not a number?"));
             }
             
         }).bounds((this.width - 200) / 2, this.height - 40, 200, 20).build());
