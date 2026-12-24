@@ -7,7 +7,11 @@
 	"authors": [
 		"Lost Agent"
 	],
-	"contact": {},
+	"contact": {
+		"homepage": "https://github.com/hasanhuseyinkahraman/sensitivity-enhancer",
+		"sources": "https://github.com/hasanhuseyinkahraman/sensitivity-enhancer",
+		"issues": "https://github.com/hasanhuseyinkahraman/sensitivity-enhancer/issues"
+	},
 	"license": "MIT",
 	"icon": "assets/sensitivity-enhancer/icon.png",
 	"environment": "client",
