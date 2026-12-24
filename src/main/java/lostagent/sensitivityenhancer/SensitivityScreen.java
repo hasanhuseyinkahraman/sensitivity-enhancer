@@ -36,16 +36,26 @@ public class SensitivityScreen extends Screen {
         this.addRenderableWidget(new StringWidget((this.width - 200) / 2, 70, 200, 20, Component.literal("cm/360"), this.font));
         
         // Error Text
-        this.message = new StringWidget((this.width - 200) / 2, 120, 200, 20, Component.literal(""), this.font);
+        this.message = new StringWidget((this.width - 200) / 2, this.height - 60, 200, 20, Component.literal(""), this.font);
         // Render Error Text (empty initially)
         this.addRenderableWidget(this.message);
 
         this.addRenderableWidget(Button.builder(Component.literal("Bitti"), button -> {
             try {
-            SensitivitySettings.cmper360 = Double.parseDouble(this.cmBox.getValue().replace(",", "."));
-            SensitivitySettings.cpi = Integer.parseInt(this.cpiBox.getValue());
-            IO.println("Settings saved.");
-            this.onClose(); 
+
+                double cm = Double.parseDouble(this.cmBox.getValue().replace(",", "."));
+                int cpi = Integer.parseInt(this.cpiBox.getValue());
+                if (cm <= 0 || cpi <= 0){
+                    this.message.setMessage(Component.literal("DPI ve cm/360 sıfırdan büyük olmalı."));
+                    return;
+                }
+                SensitivitySettings.cmper360 = cm;
+                SensitivitySettings.cpi = cpi;
+
+
+
+                IO.println("Settings saved.");
+                this.onClose(); 
             }
 
             catch (NumberFormatException e) {
