@@ -40,13 +40,13 @@ public class SensitivityScreen extends Screen {
         // Render Error Text (empty initially)
         this.addRenderableWidget(this.message);
 
-        this.addRenderableWidget(Button.builder(Component.literal("Bitti"), button -> {
+        this.addRenderableWidget(Button.builder(Component.literal("Done"), button -> {
             try {
 
                 double cm = Double.parseDouble(this.cmBox.getValue().replace(",", "."));
                 int cpi = Integer.parseInt(this.cpiBox.getValue());
                 if (cm <= 0 || cpi <= 0){
-                    this.message.setMessage(Component.literal("DPI ve cm/360 sıfırdan büyük olmalı."));
+                    this.message.setMessage(Component.literal("DPI and cm/360 must be greater than 0."));
                     return;
                 }
                 SensitivitySettings.cmper360 = cm;
@@ -60,7 +60,7 @@ public class SensitivityScreen extends Screen {
 
             catch (NumberFormatException e) {
                 IO.println("Error saving settings.");
-                this.message.setMessage(Component.literal("Ayarları kaydederken hata! Değerlerinizi kontrol ediniz."));
+                this.message.setMessage(Component.literal("Error while saving settings. Check values given"));
             }
             
         }).bounds((this.width - 200) / 2, this.height - 40, 200, 20).build());

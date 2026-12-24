@@ -22,7 +22,7 @@ public abstract class MouseSettingsScreenMixin extends OptionsSubScreen {
     @Inject(method= "addOptions", at = @At("TAIL"))
 
     private void addMyButton(CallbackInfo info) {
-        this.list.addBig(Button.builder(Component.literal("Geliştirilmiş Fare Hassasiyeti"), button -> {
+        this.list.addBig(Button.builder(Component.literal("Enhanced Sensitivity"), button -> {
             this.minecraft.gui.setScreen(new SensitivityScreen(this));
         }).build());
 
