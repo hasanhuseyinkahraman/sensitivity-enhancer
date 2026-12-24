@@ -3,17 +3,14 @@
 	"id": "sensitivity-enhancer",
 	"version": "${version}",
 	"name": "Sensitivity Enhancer",
-	"description": "Replacing Minecraft's own sensitivity with a new and improved one.",
+	"description": "Set your Minecraft sensitivity by giving your mouse DPI and cm/360",
 	"authors": [
 		"Lost Agent"
 	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
-	"license": "CC0-1.0",
+	"contact": {},
+	"license": "MIT",
 	"icon": "assets/sensitivity-enhancer/icon.png",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
 		"main": [
 			"lostagent.sensitivityenhancer.SensitivityEnhancer"
