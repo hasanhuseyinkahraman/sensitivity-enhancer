@@ -26,11 +26,26 @@ public class SensitivitySettings {
     try {
         String text = Files.readString(file);
         String[] lines = text.split("\n");
-        cpi = Integer.parseInt(lines[0].replace("cpi=", ""));
-        cmper360 = Double.parseDouble(lines[1].replace("cmper360=", ""));
+        int newCpi = Integer.parseInt(lines[0].replace("cpi=", ""));
+        double newCmper360 = Double.parseDouble(lines[1].replace("cmper360=", ""));
+        if (newCpi <= 0 || newCmper360 <= 0){
+            IO.println("Settings must be greater than 0, using the defaults.");
+            return;
+        }
+        cpi = newCpi;
+        cmper360 = newCmper360;
+
+
     } catch (IOException e) {
         IO.println("No settings file, using the defaults.");
+    } catch (NumberFormatException e) {
+        IO.println("Settings file broken, using the defaults.");
+
+    } catch (ArrayIndexOutOfBoundsException e) {
+        IO.println("Settings file broken, using the defaults.");
+
     }
+    
 }
 
 
