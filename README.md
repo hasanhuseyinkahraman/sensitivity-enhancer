@@ -1,9 +1,17 @@
 # Sensitivity Enhancer
 
-## Setup
+This mod basically adds a new and better way of setting your sensitivity in Minecraft. You give your mouse DPI and cm/360 and the mod sets the sensitivity for you! This is particularly good if you want to stay in the same sensitivity from your fps games (Though one cm/360 is not best for all games). 
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## How to use
+1. The Menu is at Options > Controls > Mouse Settings > Enhanced Sensitivity.
+2. Type in your DPI and preferred cm/360. You can find your DPI at your mouse software or on the manufacturer's page. If you don't know/couldn't find your DPI then it is probably 800, as it is the most common value for it.
+
+## Requirements
+- Minecraft 26.4.1
+- Fabric Loader and Fabric API
+
+## AI disclosure
+This is my first mod, and I made it because I couldn't find a similar mod for "26.4.1". I used Claude to explain how things work. I also got some of the code from Claude. It also checked my code and helped me test the mod.
 
 ## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+MIT
