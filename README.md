@@ -21,8 +21,5 @@ With 1600 DPI 43.2 cm/360, mouse movement simulated by a script, angle read from
 ## AI disclosure
 This is my first mod, and I made it because I couldn't find a similar mod for "26.4.1". I used Claude to explain how things work. I also got some of the code from Claude. It also checked my code and helped me test the mod.
 
-
-
-
 ## License
 MIT
