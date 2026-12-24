@@ -14,6 +14,7 @@ With 1600 DPI 43.2 cm/360, mouse movement simulated by a script, angle read from
 | 21.6 cm | 180° | 180.0° |
 | 43.2 cm | 360° | 360.0° |
 | 43.2 cm with a spyglass | 45° | 45.0° |
+
 ## Requirements
 - Minecraft 26.4.1
 - Fabric Loader and Fabric API
