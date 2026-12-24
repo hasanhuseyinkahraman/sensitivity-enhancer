@@ -1,6 +1,6 @@
 package lostagent.sensitivityenhancer.mixin;
 
-import lostagent.sensitivityenhancer.SensitivityEnhancer;
+import lostagent.sensitivityenhancer.SensitivityScreen;
 import net.minecraft.client.Options;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
@@ -22,8 +22,8 @@ public abstract class MouseSettingsScreenMixin extends OptionsSubScreen {
     @Inject(method= "addOptions", at = @At("TAIL"))
 
     private void addMyButton(CallbackInfo info) {
-        this.list.addBig(Button.builder(Component.literal("keloğlan"), button -> {
-            SensitivityEnhancer.LOGGER.info("You clicked the settings button.");
+        this.list.addBig(Button.builder(Component.literal("Geliştirilmiş Fare Hassasiyeti"), button -> {
+            this.minecraft.gui.setScreen(new SensitivityScreen(this));
         }).build());
 
     }
