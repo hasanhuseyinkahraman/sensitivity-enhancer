@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "sensitivity-enhancer",
+	"version": "${version}",
+	"name": "Sensitivity Enhancer",
+	"description": "Replacing Minecraft's own sensitivity with a new and improved one.",
+	"authors": [
+		"Lost Agent"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/sensitivity-enhancer/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lostagent.sensitivityenhancer.SensitivityEnhancer"
+		]
+	},
+	"mixins": [
+		"sensitivity-enhancer.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
