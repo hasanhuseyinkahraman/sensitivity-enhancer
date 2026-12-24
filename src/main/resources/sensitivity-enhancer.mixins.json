@@ -3,7 +3,8 @@
 	"package": "lostagent.sensitivityenhancer.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
-		"ExampleMixin"
+		"ExampleMixin",
+		"MouseSettingsScreenMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
