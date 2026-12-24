@@ -18,16 +18,26 @@ public class SensitivityScreen extends Screen {
 
     @Override
     protected void init() {
-        this.cpiBox = new EditBox(this.font, (this.width - 200) / 2, 20, 200, 20, Component.literal("DPI"));
+        
+        // DPI Input
+        this.cpiBox = new EditBox(this.font, (this.width - 200) / 2, 40, 200, 20, Component.literal("DPI"));
         this.cpiBox.setValue(String.valueOf( SensitivitySettings.cpi ));
         this.addRenderableWidget(this.cpiBox);
+        // DPI Label
+        this.addRenderableWidget(new StringWidget((this.width - 200) / 2, 20, 200, 20, Component.literal("DPI"), this.font));
         
-        
-        this.cmBox = new EditBox(this.font, (this.width - 200) / 2, 60, 200, 20, Component.literal("cm/360"));
+
+        // cm/360 Input
+        this.cmBox = new EditBox(this.font, (this.width - 200) / 2, 90, 200, 20, Component.literal("cm/360"));
         this.cmBox.setValue(String.valueOf( SensitivitySettings.cmper360 ));
         this.addRenderableWidget(this.cmBox);
         
-        this.message = new StringWidget((this.width - 200) / 2, 90, 220, 20, Component.literal(""), this.font);
+        // cm/360 Label
+        this.addRenderableWidget(new StringWidget((this.width - 200) / 2, 70, 200, 20, Component.literal("cm/360"), this.font));
+        
+        // Error Text
+        this.message = new StringWidget((this.width - 200) / 2, 120, 200, 20, Component.literal(""), this.font);
+        // Render Error Text (empty initially)
         this.addRenderableWidget(this.message);
 
         this.addRenderableWidget(Button.builder(Component.literal("Bitti"), button -> {
@@ -40,7 +50,7 @@ public class SensitivityScreen extends Screen {
 
             catch (NumberFormatException e) {
                 IO.println("Error saving settings.");
-                this.message.setMessage(Component.literal("Error saving settings, mayhaps not a number?"));
+                this.message.setMessage(Component.literal("Ayarları kaydederken hata! Değerlerinizi kontrol ediniz."));
             }
             
         }).bounds((this.width - 200) / 2, this.height - 40, 200, 20).build());
